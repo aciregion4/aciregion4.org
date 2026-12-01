@@ -1,0 +1,15 @@
+.DS_Store
+._*
+.bundle/
+.jekyll-cache/
+.jekyll-metadata
+Thumbs.db
+_site/
+vendor/
+__pycache__/
+
+# files the Claude desktop app drops here when it delivers something
+Claude outputs/
+
+# never commit receipts, account recovery codes or attendee data
+private/

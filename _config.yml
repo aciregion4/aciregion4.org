@@ -1,0 +1,14 @@
+title: "ACI Region 4"
+description: "ACI Region 4 events, starting with the Region 4 Happy Birthday Rally, May 12-16, 2027, Tiffin, Ohio."
+# Custom domain goes live once aciregion4.org is bought and DNS is set (see docs/domain-procurement.md).
+url: "https://aciregion4.org"
+baseurl: ""
+
+exclude:
+  - deploy.sh
+  - README.md
+  - docs/
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
+  - .bundle/
