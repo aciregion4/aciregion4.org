@@ -1,0 +1,5 @@
+<nav class="subtabs" aria-label="Rally 2027 sections">
+  {% for tab in site.data.rally_tabs %}
+    <a href="{{ tab.url | relative_url }}"{% if page.url == tab.url %} aria-current="page"{% endif %}>{{ tab.title }}</a>
+  {% endfor %}
+</nav>

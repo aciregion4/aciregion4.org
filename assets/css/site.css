@@ -39,6 +39,13 @@ img { max-width: 100%; height: auto; }
 .site-nav a:hover, .site-nav a:focus { background: rgba(255,255,255,.14); color: #fff; }
 .site-nav a[aria-current="page"] { background: var(--gold); color: var(--navy-dark); font-weight: 600; }
 
+/* Section sub-tabs (e.g. Rally 2027: Overview / Before You Go / At the Rally) */
+.subtabs { display: flex; flex-wrap: wrap; gap: .3rem; border-bottom: 2px solid var(--line); margin: 0 0 1.5rem; }
+.subtabs a { padding: .5rem .9rem; text-decoration: none; color: var(--navy); font-weight: 600; border-radius: .4rem .4rem 0 0;
+             border: 2px solid transparent; border-bottom: none; margin-bottom: -2px; }
+.subtabs a:hover, .subtabs a:focus { background: #eef3fb; }
+.subtabs a[aria-current="page"] { background: var(--card); border-color: var(--line); border-bottom: 2px solid var(--card); color: var(--navy-dark); }
+
 /* Content */
 .content { padding-top: 2rem; padding-bottom: 3rem; }
 h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.15; margin: 0 0 .6rem; color: var(--navy-dark); }

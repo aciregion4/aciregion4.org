@@ -1,0 +1,7 @@
+# Tabs shown across the top of every Rally 2027 page.
+- title: "Overview"
+  url: "/rally/"
+- title: "Before You Go"
+  url: "/rally/before-you-go/"
+- title: "At the Rally"
+  url: "/rally/at-the-rally/"
