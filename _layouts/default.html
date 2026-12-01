@@ -36,7 +36,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <p><strong>Region 4 Happy Birthday Rally</strong> · May 12–16, 2027 · Seneca County Fairgrounds, Tiffin, Ohio</p>
-      <p><a href="{{ site.registration_url }}">Register</a> · <a href="{{ '/contact/' | relative_url }}">Contact</a> · Website questions: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+      <p><a href="{{ site.registration_url }}">Register</a> · <a href="{{ '/contact/' | relative_url }}">Contact</a> · Website questions: <a href="{{ site.contact_mailto | escape }}">{{ site.contact_email }}</a></p>
       <p class="fine">ACI Region 4 · Official registration and payment are through the registration form only.</p>
     </div>
   </footer>

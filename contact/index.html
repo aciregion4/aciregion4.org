@@ -6,7 +6,7 @@ description: "How to reach ACI Region 4 about the website and the 2027 rally."
 
 <dl class="details">
   <dt>Website questions</dt>
-  <dd><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></dd>
+  <dd><a href="{{ site.contact_mailto | escape }}">Email the Region 4 Webmaster</a> ({{ site.contact_email }}, with a copy to {{ site.contact_cc }})</dd>
   <dt>Registration</dt>
   <dd>Register, and review fees and options, on the <a href="{{ site.registration_url }}">official registration form</a>.</dd>
 </dl>

@@ -9,7 +9,10 @@ baseurl: "/aciregion4.org"
 preview: true   # true adds a "preview" banner and asks search engines not to index the site
 
 registration_url: "https://www.cognitoforms.com/WBCCIRegion4/_2027Region4RallyRegistration"
-contact_email: "aciregion4web@gmail.com"
+# Website questions go to the Region 4 Webmaster, with the web-services address copied on every email link.
+contact_email: "aciregion4webmaster@gmail.com"
+contact_cc: "aciregion4web@gmail.com"
+contact_mailto: "mailto:aciregion4webmaster@gmail.com?cc=aciregion4web@gmail.com&subject=ACI%20Region%204%20website%20question"
 
 defaults:
   - scope:
