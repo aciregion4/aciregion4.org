@@ -1,0 +1,13 @@
+# Top navigation, in order. Edit here to add, rename or reorder menu items.
+- title: "Home"
+  url: "/"
+- title: "Rally 2027"
+  url: "/rally/"
+- title: "Before You Go"
+  url: "/before-you-go/"
+- title: "At the Rally"
+  url: "/at-the-rally/"
+- title: "About"
+  url: "/about/"
+- title: "Contact"
+  url: "/contact/"

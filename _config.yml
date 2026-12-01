@@ -1,13 +1,26 @@
 title: "ACI Region 4"
 description: "ACI Region 4 events, starting with the Region 4 Happy Birthday Rally, May 12-16, 2027, Tiffin, Ohio."
-# Custom domain goes live once aciregion4.org is bought and DNS is set (see docs/domain-procurement.md).
-url: "https://aciregion4.org"
-baseurl: ""
+
+# PREVIEW SETTINGS (until cutover):
+#   Site is served at https://aciregion4.github.io/aciregion4.org/ while aciregion4.org shows the placeholder.
+# AT CUTOVER: set url to "https://aciregion4.org", baseurl to "", preview to false, and add the CNAME file.
+url: "https://aciregion4.github.io"
+baseurl: "/aciregion4.org"
+preview: true   # true adds a "preview" banner and asks search engines not to index the site
+
+registration_url: "https://www.cognitoforms.com/WBCCIRegion4/_2027Region4RallyRegistration"
+contact_email: "aciregion4web@gmail.com"
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
 
 exclude:
   - deploy.sh
   - README.md
-  - docs/
+  - placeholder/
   - vendor/
   - Gemfile
   - Gemfile.lock

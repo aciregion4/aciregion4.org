@@ -1,0 +1,88 @@
+/* ACI Region 4 site styles. Colors drawn from the 2027 rally logo. */
+:root {
+  --navy: #163a7a;
+  --navy-dark: #0f2a5a;
+  --gold: #f2cf4a;
+  --green: #3e7d3a;
+  --ink: #1f2933;
+  --muted: #5b6475;
+  --bg: #faf8f4;
+  --card: #ffffff;
+  --line: #e6e1d8;
+  --ready: #2f7d32;
+  --soon: #8a6d1d;
+  --soon-bg: #fbf3d6;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+       font-size: 1.0625rem; line-height: 1.55; color: var(--ink); background: var(--bg); }
+a { color: var(--navy); }
+a:hover, a:focus { color: var(--navy-dark); }
+img { max-width: 100%; height: auto; }
+.wrap { max-width: 60rem; margin: 0 auto; padding: 0 1.1rem; }
+
+/* Preview banner (removed at cutover by setting preview: false) */
+.preview-banner { background: var(--gold); color: var(--navy-dark); text-align: center; font-size: .9rem;
+                  font-weight: 600; padding: .35rem 1rem; }
+
+/* Header */
+.site-header { background: var(--navy); color: #fff; }
+.header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1.2rem;
+                padding-top: .7rem; padding-bottom: .7rem; }
+.brand { display: flex; align-items: center; gap: .7rem; color: #fff; text-decoration: none; }
+.brand img { background: #fff; border-radius: 50%; }
+.brand-text { font-weight: 700; font-size: 1.2rem; line-height: 1.15; }
+.brand-text small { display: block; font-weight: 400; font-size: .8rem; opacity: .85; letter-spacing: .04em; }
+.site-nav { display: flex; flex-wrap: wrap; gap: .25rem; }
+.site-nav a { color: #fff; text-decoration: none; padding: .4rem .65rem; border-radius: .4rem; font-size: .97rem; }
+.site-nav a:hover, .site-nav a:focus { background: rgba(255,255,255,.14); color: #fff; }
+.site-nav a[aria-current="page"] { background: var(--gold); color: var(--navy-dark); font-weight: 600; }
+
+/* Content */
+.content { padding-top: 2rem; padding-bottom: 3rem; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.15; margin: 0 0 .6rem; color: var(--navy-dark); }
+h2 { font-size: 1.4rem; margin: 2rem 0 .6rem; color: var(--navy-dark); }
+h3 { font-size: 1.1rem; margin: 1.4rem 0 .4rem; }
+.lead { font-size: 1.2rem; color: var(--muted); margin-top: 0; }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: auto 1fr; gap: 1.5rem; align-items: center; margin-bottom: 1.5rem; }
+.hero img { width: 150px; }
+.hero .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .85rem; color: var(--green); font-weight: 700; margin: 0; }
+.facts { font-size: 1.15rem; margin: .3rem 0 1rem; }
+.facts strong { color: var(--navy-dark); }
+@media (max-width: 560px) { .hero { grid-template-columns: 1fr; text-align: center; } .hero img { margin: 0 auto; width: 130px; } }
+
+/* Buttons */
+.btn { display: inline-block; background: var(--navy); color: #fff; text-decoration: none; font-weight: 600;
+       padding: .75rem 1.5rem; border-radius: .5rem; }
+.btn:hover, .btn:focus { background: var(--navy-dark); color: #fff; }
+.btn.gold { background: var(--gold); color: var(--navy-dark); }
+.btn.gold:hover, .btn.gold:focus { filter: brightness(1.05); color: var(--navy-dark); }
+
+/* Cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; margin: 1rem 0; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1.1rem 1.15rem;
+        display: block; color: inherit; text-decoration: none; }
+a.card:hover, a.card:focus { border-color: var(--navy); box-shadow: 0 2px 10px rgba(22,58,122,.12); color: inherit; }
+.card h3 { margin: .35rem 0 .3rem; color: var(--navy-dark); }
+.card p { margin: 0; color: var(--muted); font-size: .97rem; }
+.tag { display: inline-block; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
+       padding: .12rem .5rem; border-radius: 1rem; }
+.tag.ready { background: #e3f1e4; color: var(--ready); }
+.tag.soon { background: var(--soon-bg); color: var(--soon); }
+
+/* Callouts and lists */
+.note { background: var(--soon-bg); border-left: 4px solid var(--gold); padding: .8rem 1rem; border-radius: .35rem; }
+.info { background: #eef3fb; border-left: 4px solid var(--navy); padding: .8rem 1rem; border-radius: .35rem; }
+dl.details { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.2rem; margin: 1rem 0; }
+dl.details dt { font-weight: 700; color: var(--navy-dark); }
+dl.details dd { margin: 0; }
+@media (max-width: 560px) { dl.details { grid-template-columns: 1fr; } dl.details dd { margin-bottom: .5rem; } }
+
+/* Footer */
+.site-footer { background: var(--navy-dark); color: #dfe6f3; font-size: .93rem; padding: 1.4rem 0; }
+.site-footer a { color: #fff; }
+.site-footer p { margin: .3rem 0; }
+.site-footer .fine { opacity: .75; font-size: .85rem; }
