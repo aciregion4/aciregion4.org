@@ -1,0 +1,16 @@
+---
+title: "Updates"
+description: "News and website updates from ACI Region 4, newest first."
+---
+<h1>Updates</h1>
+<p class="lead">News and website changes, newest first. Want these sent to you automatically? <a href="{{ '/get-updates/' | relative_url }}">Here's how</a>.</p>
+
+<ul class="post-list">
+{% for post in site.posts %}
+  <li>
+    <span class="date">{{ post.date | date: "%B %-d, %Y" }}</span>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+  </li>
+{% endfor %}
+</ul>

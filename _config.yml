@@ -14,11 +14,26 @@ contact_email: "aciregion4webmaster@gmail.com"
 contact_cc: "aciregion4web@gmail.com"
 contact_mailto: "mailto:aciregion4webmaster@gmail.com?cc=aciregion4web@gmail.com&subject=ACI%20Region%204%20website%20question"
 
+# RSS feed (jekyll-feed, built into GitHub Pages). Posts in _posts/ go into /feed.xml automatically.
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml
+author:
+  name: "ACI Region 4"
+  email: "aciregion4web@gmail.com"
+permalink: /updates/:year/:month/:day/:title/
+
 defaults:
   - scope:
       path: ""
     values:
       layout: default
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
 
 exclude:
   - deploy.sh

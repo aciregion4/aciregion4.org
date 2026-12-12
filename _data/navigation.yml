@@ -5,6 +5,8 @@
   url: "/rally/"
 - title: "Caravans"
   url: "/caravans/"
+- title: "Updates"
+  url: "/updates/"
 - title: "About"
   url: "/about/"
 - title: "Contact"
