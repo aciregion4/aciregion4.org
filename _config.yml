@@ -4,9 +4,9 @@ description: "ACI Region 4 events, starting with the Region 4 Happy Birthday Ral
 # PREVIEW SETTINGS (until cutover):
 #   Site is served at https://aciregion4.github.io/aciregion4.org/ while aciregion4.org shows the placeholder.
 # AT CUTOVER: set url to "https://aciregion4.org", baseurl to "", preview to false, and add the CNAME file.
-url: "https://aciregion4.github.io"
-baseurl: "/aciregion4.org"
-preview: true   # true adds a "preview" banner and asks search engines not to index the site
+url: "https://aciregion4.org"
+baseurl: ""
+preview: false  # true adds a "preview" banner and asks search engines not to index the site
 
 registration_url: "https://www.cognitoforms.com/WBCCIRegion4/_2027Region4RallyRegistration"
 # Website questions go to the Region 4 Webmaster, with the web-services address copied on every email link.
